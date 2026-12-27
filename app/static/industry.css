@@ -1,0 +1,101 @@
+.chain-active liquid-topology { height:300px; opacity:.48 }
+.chain-active .portal { min-height:0; height:auto; padding:24px 0; gap:8px }
+.chain-active .portal h1 { font-size:30px; margin:0 }
+.chain-active .finder { margin-top:6px; width:min(100%,680px) }
+#chain { padding:24px 0; border-bottom:1px solid var(--line); min-width:0; overflow-wrap:anywhere }
+#chain .chain-controls, #chain-tabs, .chain-heading, #chain-suggestions { display:flex; flex-wrap:wrap; align-items:center; gap:10px 18px }
+#chain .chain-controls label { display:flex; align-items:center; gap:10px; max-width:100%; white-space:nowrap }
+#chain select { min-height:38px; padding-inline:10px; font-size:14px }
+#chain-root { width:clamp(180px,30vw,420px); min-width:0 }
+#chain-count { margin-left:auto; font-size:14px; color:var(--muted) }
+#chain button { background:none; color:var(--accent); border:none; padding:4px 0; white-space:normal; text-align:left; min-height:32px; overflow-wrap:anywhere }
+#chain button:hover { color:white; text-decoration:underline }
+#chain-suggestions { margin:12px 0; font-size:14px; color:var(--muted) }
+#chain-tabs { margin:18px 0; gap:4px; border-bottom:1px solid var(--line) }
+#chain-tabs button { border-radius:0; padding:9px 14px; color:var(--muted); border-bottom:2px solid transparent }
+#chain-tabs button[aria-pressed=true] { border-color:#78decd; color:#96e3d8 }
+.chain-scroll { overflow:auto; max-height:65vh; background:#080f24; border:1px solid var(--line); border-radius:10px }
+.chain-board { display:flex; position:relative; width:max-content; min-width:100%; justify-content:center; gap:60px; padding:18px 24px 24px; background:radial-gradient(#899aff22 .8px,transparent 1px) 0 0/18px 18px }
+.chain-board svg { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; stroke:#8497d5; fill:none; stroke-width:1.6 }
+.chain-col { width:210px; display:flex; flex-direction:column; gap:14px; position:relative }
+.chain-col h3 { font-size:14px; color:var(--muted); margin:0 0 4px }
+.chain-box { background:#101b38; border:1px solid #42547d; padding:13px 16px; border-radius:7px }
+.chain-box.chain-core { border-color:#66c5b5; background:#0c3039 }
+.chain-box small, .chain-note, .chain-extra, .chain-fact p { color:var(--muted); font-size:13px }
+#chain .chain-box > button { display:block; font-size:18px; color:var(--ink); font-weight:600 }
+.chain-extra { border-top:1px solid var(--line); margin-top:6px }
+#chain .chain-extra button { font-size:13px }
+#chain table { min-width:680px; margin:0; table-layout:fixed; width:100% }
+#chain td { vertical-align:top }
+#chain td button, #chain .chain-path { display:block }
+#chain .chain-path { width:100%; padding:14px 0; border-bottom:1px solid var(--line); border-radius:0 }
+.chain-path small { color:#89d5cb }
+.chain-heading { margin:20px 0 10px; font-size:18px }
+.chain-fact { padding:12px 0; border-top:1px solid var(--line); font-size:14px }
+.chain-fact p { margin:5px 0; font-size:15px; max-width:80ch }
+.chain-fact p ~ a { display:inline-block; margin-right:10px; color:#89d5cb }
+@media(max-width:600px) {
+  #chain-tabs { justify-content:space-between }
+  #chain-tabs button { padding:8px 2px; font-size:14px }
+  #chain-count { margin:0 }
+  .chain-board { padding:16px; gap:36px }
+  .chain-col { width:186px }
+}
+
+/* The graph spans both columns. The outline stays alongside the selected evidence. */
+#chain-content:has(.chain-directory) {
+  display:grid; grid-template-columns:minmax(300px, 36%) minmax(0,1fr);
+  gap:0 28px; align-items:start;
+}
+#chain-result:has(.chain-directory) { display:contents }
+#chain-result:has(.chain-directory) > :not(.chain-directory) { grid-column:1/-1 }
+.chain-directory { grid-column:1; min-width:0; padding-right:20px; border-right:1px solid var(--line) }
+.chain-directory h3, #chain-evidence h3 { margin:0; color:var(--muted); font-size:15px; font-weight:500 }
+.directory-tools { display:flex; align-items:center; justify-content:space-between; margin:0 0 10px }
+#chain .directory-tools button { font-size:13px }
+.directory-row { display:flex; align-items:baseline; gap:8px; min-width:0 }
+.directory-row small, .chain-group summary small { color:var(--muted); font-size:12px; flex:none }
+#chain button.directory-item { flex:1; min-width:0; color:#cbd8f7; padding:6px 4px; line-height:1.5 }
+#chain .directory-row:has([aria-current]) { background:#0b303b; box-shadow:inset 2px 0 #75d6c8 }
+#chain button.directory-item[aria-current] { color:#a4f1e7 }
+.chain-directory > .directory-row { padding:4px 10px; background:#111e38 }
+#chain .chain-directory > .directory-row button { font-weight:600; font-size:19px }
+.chain-group { margin:0 0 0 16px; padding:4px 0 4px 16px; position:relative }
+.chain-group summary { display:flex; gap:9px; align-items:center; font-size:15px; color:var(--ink); padding:6px 0; cursor:pointer }
+.chain-group summary::-webkit-details-marker { display:none }
+.chain-group summary::before, .directory-toggle::before { content:"▸"; color:#83cfc7 }
+.chain-group[open] > summary::before, .directory-toggle[aria-expanded=true]::before { content:"▾" }
+.chain-group ul { list-style:none; margin:0 0 0 5px; padding:0 }
+.chain-group li { position:relative; margin:0; padding:0 0 0 18px }
+.chain-group::before, .chain-group li::before {
+  content:""; position:absolute; top:0; left:0; bottom:0; border-left:1px solid #384965;
+}
+.chain-group::after, .chain-group li::after {
+  content:""; position:absolute; left:0; top:18px; width:13px; border-top:1px solid #384965;
+}
+.chain-group::after { top:23px; width:10px }
+.chain-group:last-child::before { height:23px }
+.chain-group li:last-child::before { height:18px }
+#chain .directory-toggle { padding:0 3px; min-width:20px }
+#chain-result:has(.chain-directory) + #chain-evidence {
+  position:sticky; top:16px; max-height:76vh; overflow:auto; padding-right:12px; scroll-margin:16px;
+}
+#chain-evidence .chain-heading { margin:0 0 12px; justify-content:space-between }
+#chain-evidence .chain-heading a { font-size:21px; color:var(--ink); font-weight:600 }
+#chain-evidence .chain-heading button { font-size:14px }
+.directory-intro { color:#cbd5ef; font-size:15px; line-height:1.85; margin:0 0 20px; max-width:72ch }
+#chain-evidence h3 { margin-bottom:10px }
+@media(max-width:850px) {
+  #chain-content:has(.chain-directory) { grid-template-columns:minmax(0,1fr); gap:12px }
+  .chain-directory { padding:0 0 14px; border-right:0; border-bottom:1px solid var(--line) }
+  #chain-result:has(.chain-directory) + #chain-evidence { position:static; max-height:none; padding:0 }
+  .chain-group li { padding-left:14px }
+  .directory-row { gap:4px }
+}
+@media(max-width:650px) {
+  #chain-tabs { justify-content:flex-start; gap:4px 15px }
+}
+.chain-directory .chain-note { margin:10px 0; line-height:1.6 }
+.chain-group summary { color:#b9cbff; font-weight:600 }
+.directory-row small.directory-trade { color:#89e4d4; font-weight:600 }
+.directory-via { display:block; margin:0 0 6px 16px; font-size:13px; color:var(--muted) }

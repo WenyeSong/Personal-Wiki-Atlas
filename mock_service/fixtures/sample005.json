@@ -1,0 +1,23 @@
+{
+  "user_id": "user001",
+  "kb_id": "kb001",
+  "doc_id": "doc005",
+  "doc_name": "星河读书会春季安排.txt",
+  "status": "COMPLETED",
+  "chunks": [
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc005",
+      "chunk_id": "1",
+      "order": 1,
+      "content": "星河读书会的春季主题是城市自然观察。"
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc005",
+      "chunk_id": "2",
+      "order": 2,
+      "content": "青松图书馆为读书会提供植物图鉴和记录本。"
+    }
+  ]
+}

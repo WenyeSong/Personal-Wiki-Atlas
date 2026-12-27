@@ -1,0 +1,8 @@
+# 独立的 MinerU 服务环境，适用于本地 Apple Silicon Mac。
+# pipeline 会安装 PyTorch 等推理依赖，mlx 用于 Apple Silicon。
+mineru[pipeline,mlx]==3.3.1
+# MinerU 3.3.1 的 pdf_text_tool 仍按 pdftext<0.7 的字符列表接口编写；
+# pdftext 0.7 起 get_chars() 返回 PageChars 对象，会触发
+# "TypeError: 'PageChars' object is not iterable"，因此固定 0.6.3。
+pdftext==0.6.3
+six>=1.17,<2

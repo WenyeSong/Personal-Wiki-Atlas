@@ -1,0 +1,23 @@
+{
+  "user_id": "user001",
+  "kb_id": "kb001",
+  "doc_id": "doc006",
+  "doc_name": "阳台种植指南.txt",
+  "status": "COMPLETED",
+  "chunks": [
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc006",
+      "chunk_id": "1",
+      "order": 1,
+      "content": "薄荷喜欢湿润且排水良好的土壤。"
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc006",
+      "chunk_id": "2",
+      "order": 2,
+      "content": "薄荷可通过扦插繁殖，生根后移入花盆。"
+    }
+  ]
+}

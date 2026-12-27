@@ -1,0 +1,23 @@
+{
+  "user_id": "user001",
+  "kb_id": "kb001",
+  "doc_id": "doc004",
+  "doc_name": "星河读书会简介.txt",
+  "status": "COMPLETED",
+  "chunks": [
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc004",
+      "chunk_id": "1",
+      "order": 1,
+      "content": "星河读书会每月举办一次主题共读。"
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc004",
+      "chunk_id": "2",
+      "order": 2,
+      "content": "星河读书会在青松图书馆二楼举办，参加者需提前预约。"
+    }
+  ]
+}

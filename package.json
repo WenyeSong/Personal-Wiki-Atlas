@@ -1,0 +1,15 @@
+{
+  "name": "personal-wiki-graph",
+  "private": true,
+  "scripts": {
+    "build:graph": "esbuild app/static/graph.js --bundle --minify --legal-comments=inline --outfile=app/static/graph.bundle.js"
+  },
+  "dependencies": {
+    "graphology": "^0.26.0",
+    "graphology-layout-forceatlas2": "^0.10.1",
+    "sigma": "^3.0.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

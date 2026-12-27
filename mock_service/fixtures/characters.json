@@ -1,0 +1,44 @@
+{
+  "user_id": "user001",
+  "kb_id": "kb001",
+  "doc_id": "doc001",
+  "doc_name": "原神角色介绍.pdf",
+  "status": "COMPLETED",
+  "chunks": [
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc001",
+      "chunk_id": "1",
+      "content": "胡桃是原神中的火元素角色。",
+      "order": 1
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc001",
+      "chunk_id": "2",
+      "content": "胡桃是往生堂第七十七代堂主。",
+      "order": 2
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc001",
+      "chunk_id": "3",
+      "content": "钟离是往生堂的客卿。",
+      "order": 3
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc001",
+      "chunk_id": "4",
+      "content": "香菱是原神中的火元素角色，也是璃月港万民堂的厨师。",
+      "order": 4
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc001",
+      "chunk_id": "5",
+      "content": "安柏是原神中的火元素角色，也是蒙德西风骑士团的侦察骑士。",
+      "order": 5
+    }
+  ]
+}

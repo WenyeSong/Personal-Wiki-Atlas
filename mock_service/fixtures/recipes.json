@@ -1,0 +1,51 @@
+{
+  "user_id": "user001",
+  "kb_id": "kb001",
+  "doc_id": "doc002",
+  "doc_name": "原神料理介绍.pdf",
+  "status": "COMPLETED",
+  "chunks": [
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc002",
+      "chunk_id": "1",
+      "content": "胡桃的特殊料理是幽幽大行军。",
+      "order": 1
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc002",
+      "chunk_id": "2",
+      "content": "幽幽大行军由素鲍鱼制作而来。",
+      "order": 2
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc002",
+      "chunk_id": "3",
+      "content": "香菱的特殊料理是万民堂水煮鱼。",
+      "order": 3
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc002",
+      "chunk_id": "4",
+      "content": "万民堂水煮鱼由水煮黑背鲈制作而来。",
+      "order": 4
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc002",
+      "chunk_id": "5",
+      "content": "安柏的特殊料理是侦察骑士烤肉。",
+      "order": 5
+    },
+    {
+      "kb_id": "kb001",
+      "doc_id": "doc002",
+      "chunk_id": "6",
+      "content": "侦察骑士烤肉由烤肉排制作而来。",
+      "order": 6
+    }
+  ]
+}
